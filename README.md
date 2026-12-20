@@ -110,9 +110,30 @@ Learning Outcomes
 * Linux systemd service management.
 * Cloud security group configuration.
 
+Project Evidence & Screenshots
+
+The following screenshots demonstrate the successful deployment, containerization, and monitoring of the portfolio application.
+
+1. AWS Infrastructure
+
+2. Portfolio Website
+
+3. Nginx Web Server
+
+4. Docker Container
+
+5. Docker Hub Image
+
+6. Prometheus Targets
+
+7. Node Exporter Metrics
+
+8. Grafana Monitoring Dashboard
+
+
 Author
 
-Mohammed Musthaffa KN
+Mohammed Musthaffa KM
 
 GitHub: Musthaffaa
 
